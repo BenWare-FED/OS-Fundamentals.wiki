@@ -16,4 +16,28 @@
 
 **_heap_**: Dynamically allocates memory.
 
+## Process control Block(PCB)
+
+_**process state**_: The status of the process such as running or interrupted.
+
+_**process number**_: The numerical ID of the process.
+
+_**program counter**_
+
+_**registers**_: Stores data contained in the registers if another process needs to use the registers.
+
+_**memory limits**_
+
+_**list of open files**_
+
 **_stack_**: Contains local variables, return addresses, and function parameters.
+
+## Types of processes
+
+_**User Processes**_:
+
+_**Service Processes**_:
+
+_**System Processes**_:
+
+_**Environment subsystem server processes**_: Service from the kernel mode to the user mode.
