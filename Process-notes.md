@@ -16,6 +16,9 @@
 
 **_heap_**: Dynamically allocates memory.
 
+
+**_stack_**: Contains local variables, return addresses, and function parameters.
+
 ## Process control Block(PCB)
 
 _**process state**_: The status of the process such as running or interrupted.
@@ -29,8 +32,6 @@ _**registers**_: Stores data contained in the registers if another process needs
 _**memory limits**_
 
 _**list of open files**_
-
-**_stack_**: Contains local variables, return addresses, and function parameters.
 
 ## Types of processes
 
