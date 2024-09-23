@@ -16,7 +16,6 @@
 
 **_heap_**: Dynamically allocates memory.
 
-
 **_stack_**: Contains local variables, return addresses, and function parameters.
 
 ## Process control Block(PCB)
