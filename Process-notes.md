@@ -42,3 +42,15 @@ _**Service Processes**_:
 _**System Processes**_:
 
 _**Environment subsystem server processes**_: Service from the kernel mode to the user mode.
+
+## IPC & Synchronization
+
+_**IPC**_: Interprocess communication. Two methods are message passing and shared memory.
+
+_**Message Passing**_:
+
+_**Shared Passing**_:
+
+_**Pipes**_
+
+_**Sockets**_: Low level communication technique. Is the IP address + the port. ex 146.86.5.20:1625  going to 161.25.19.8:80
