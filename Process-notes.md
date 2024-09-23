@@ -8,6 +8,14 @@
 
 **_Thread_**: The actual part of the program that is running.
 
+## Process states
+
+_**New**_
+
+_**Ready**_
+
+_**Waiting**_
+
 ## **Parts of the process in memory**
 
 **_text_**: The actual code
