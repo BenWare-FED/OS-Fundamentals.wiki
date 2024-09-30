@@ -18,6 +18,8 @@ _**Waiting**_
 
 ## **Parts of the process in memory**
 
+In the user space
+
 **_text_**: The actual code
 
 **_data_**: The global variables
