@@ -34,7 +34,7 @@ _**process state**_: The status of the process such as running or interrupted.
 
 _**process number**_: The numerical ID of the process.
 
-_**program counter**_
+_**program counter**_:Keeps track of what statement is going to be executed next
 
 _**registers**_: Stores data contained in the registers if another process needs to use the registers.
 
