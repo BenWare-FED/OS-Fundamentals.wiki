@@ -28,7 +28,7 @@ _**Waiting**_
 
 ## Process control Block(PCB)
 
-Stores information and data about processes.
+Stores information and data about processes. Stored in the kernel mode
 
 _**process state**_: The status of the process such as running or interrupted.
 
