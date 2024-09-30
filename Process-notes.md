@@ -28,6 +28,8 @@ _**Waiting**_
 
 ## Process control Block(PCB)
 
+Stores information and data about processes.
+
 _**process state**_: The status of the process such as running or interrupted.
 
 _**process number**_: The numerical ID of the process.
