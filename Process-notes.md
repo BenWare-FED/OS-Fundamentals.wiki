@@ -63,3 +63,12 @@ _**Shared Memory Passing**_:
 _**Pipes**_: This thing |. Only goes in one direction.
 
 _**Sockets**_: Low level communication technique. Is the IP address + the port. ex 146.86.5.20:1625  going to 161.25.19.8:80
+
+
+## Linux stuff
+
+Need to use fork() and exec() to create a new child process
+
+fork():
+
+exec(): Replaces the code in the child process with that of a different program.
