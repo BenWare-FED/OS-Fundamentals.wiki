@@ -66,6 +66,13 @@ _**Pipes**_: This thing |. Only goes in one direction.
 
 _**Sockets**_: Low level communication technique. Is the IP address + the port. ex 146.86.5.20:1625  going to 161.25.19.8:80
 
+## Windows stuff
+
+System calls to create processes
+
+ CreateProcess
+
+ CreateProcessAsUser
 
 ## Linux stuff
 
