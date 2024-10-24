@@ -1,1 +1,1 @@
-fsdfsd
+Page: A section of a virtual address space that a process is using. Normal pages are 4 KB in size.
