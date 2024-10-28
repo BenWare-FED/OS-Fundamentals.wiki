@@ -15,3 +15,5 @@ Shareable: Data that can be shared across processes
 Stack:
 
 Unusable: The rest of the memory in the section of RAM that a process is using.
+
+Working set: How much is being used by the physical memory
