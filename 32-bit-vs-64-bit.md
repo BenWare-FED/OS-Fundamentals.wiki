@@ -15,3 +15,5 @@ System folder on your computer holds 16 bit applications while System32 holds th
 32 bit applications uses 4 GB, two for the user and two for the system. 2 ^ 32 = 4 GB
 
 2 ^ 64 = 16 Exabytes but the largest memory is 48 bits which 2 ^ 48 is 256 TB
+
+32 bit process have a max virtual address space of 2 to 4 GB.
