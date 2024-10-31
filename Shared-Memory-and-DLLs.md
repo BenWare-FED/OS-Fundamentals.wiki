@@ -1,0 +1,1 @@
+DLL: Dynamic Link Libraries. Has no main function so it cannot run without an executable calling it to run.
