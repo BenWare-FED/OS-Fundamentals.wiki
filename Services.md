@@ -1,0 +1,1 @@
+Service: Performs a longer running operation while not interacting with the user or to supply functionality for other applications to use.
